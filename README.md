@@ -1,6 +1,6 @@
 # dsh-session-organizer
 
-> 让每个 DeepSeek Harness 会话拥有自己的专属文件夹；删除会话时，把会话、子代理和文件一起清干净。
+> 面向 **DeepSeek Harness（DSH）** 的会话工作区归档与彻底删除插件：让每个 DeepSeek Harness 会话拥有自己的专属文件夹；删除会话时，把会话、子代理和文件一起清干净。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-plugin-1082ff)](https://github.com/deepseek-ai/deepseek-harness)

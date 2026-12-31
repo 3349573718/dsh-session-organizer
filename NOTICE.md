@@ -30,7 +30,7 @@
 
 本插件不打包第三方代码。客户端脚本通过 DSH 的静态模块表使用宿主的 React 与 `ui-primitives`，并只通过 DSH 公开的插件插槽、本地 HTTP 服务和 profile bundle 机制工作。
 
-DeepSeek Harness（DSH）本身不随本仓库分发，也不在本项目 MIT 许可证覆盖范围内；其使用受 DSH 自身条款约束。本项目是独立的非官方插件，不代表 DSH 官方立场。
+本项目是采用 DeepSeek Harness（DSH）插件机制的独立非官方插件，不打包或重新分发 DeepSeek Harness 本体。DeepSeek Harness（DSH）本身不随本仓库分发，也不在本项目 MIT 许可证覆盖范围内；其使用受 DSH 自身条款约束。本项目不代表 DSH 官方立场。
 
 ## 商标
 

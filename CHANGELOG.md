@@ -2,7 +2,7 @@
 
 ## 0.6.2 — 2026-12-31
 
-- 首次公开到 GitHub，补充 MIT `LICENSE`、`NOTICE.md`、`.gitignore`、公开版 `README.md` 与 `package.json` 仓库元数据。
+- 首次公开到 GitHub，补充 MIT `LICENSE`、`NOTICE.md`、`.gitignore`、公开版 `README.md` 与 `package.json` 仓库元数据；明确注明本插件采用 DeepSeek Harness（DSH）插件机制。
 - 明确清理范围与不处理的 DSH 扩展存储（`billion-context`、`cost-meter`、bridge 日志）。
 - 整理 `DELETE` 确认区为紧凑布局：缩小确认区高度与间距，输入框/确认按钮固定高度，不再比预览区更抢眼。
 - 修正未勾选备份时的提示文案为「未勾选备份，删除后不可恢复」。
