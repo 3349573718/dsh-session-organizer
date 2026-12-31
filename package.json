@@ -1,7 +1,7 @@
 {
   "name": "dsh-session-organizer",
   "version": "0.6.2",
-  "description": "采用 DeepSeek Harness（DSH）的会话工作区归档与彻底删除插件：每个会话独立文件夹、全量预览、可选备份、回滚、离线清理与自动重启",
+  "description": "由 DeepSeek 模型辅助开发：DeepSeek Harness（DSH）会话工作区归档与彻底删除插件，每个会话独立文件夹、全量预览、可选备份、回滚、离线清理与自动重启",
   "license": "MIT",
   "author": "3349573718",
   "type": "module",
