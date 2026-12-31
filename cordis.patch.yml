@@ -1,0 +1,5 @@
+# dsh-session-organizer — host-side bundle patch.
+# 每个 DSH 会话一个专属文件夹：自动建夹、清单/索引、标题跟进、删除联动、写入规则注入。
+- insert:
+    - id: dsh-session-organizer
+      name: dsh-session-organizer
