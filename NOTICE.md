@@ -32,6 +32,10 @@
 
 本项目是采用 DeepSeek Harness（DSH）插件机制的独立非官方插件，不打包或重新分发 DeepSeek Harness 本体。DeepSeek Harness（DSH）本身不随本仓库分发，也不在本项目 MIT 许可证覆盖范围内；其使用受 DSH 自身条款约束。本项目不代表 DSH 官方立场。
 
+## 开发说明
+
+本插件在开发与调试过程中**采用 DeepSeek 模型辅助完成**：需求拆解、代码编写、问题排查、测试与文档整理均由 DeepSeek 模型协助完成。
+
 ## 商标
 
 “DeepSeek”“DeepSeek Harness”“DSH”仅用于说明兼容性，不主张任何商标权利。
